@@ -1,0 +1,308 @@
+/* VISITOR WIDGET */
+.visitor-widget {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 9999;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* DETAIL BOX */
+.visitor-box {
+  background: #5f6368;
+  color: #fff;
+  width: 260px;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  display: none;
+}
+
+.visitor-box h5 {
+  font-size: 18px;
+}
+
+.visitor-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.3);
+  font-size: 14px;
+}
+
+/* TOGGLE BUTTON */
+.visitor-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #5bc7a4;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.visitor-toggle .icon-box {
+  background: rgba(255,255,255,0.25);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.visitor-toggle .text-box {
+  text-align: left;
+  line-height: 1.2;
+}
+
+.visitor-toggle .arrow {
+  font-size: 18px;
+}
+
+/* SHOW STATE */
+.visitor-widget.active .visitor-box {
+  display: block;
+}
+
+
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: rgba(0, 0, 0, 0.45);
+  transition: background 0.3s ease;
+}
+
+.navbar-custom.scrolled {
+  background: rgba(15, 81, 50, 0.95);
+}
+
+/* tombol lebih banyak */
+.btn-desa-primary {
+  display: inline-block;
+  padding: 14px 36px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #4f8fa8, #0f5132);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.35s ease;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+.tentang-desa {
+  font-size: 19px;          /* ukuran teks */
+  line-height: 1.8;         /* jarak antar baris */
+  font-family: "Times New Roman", serif;
+}
+
+
+.btn-desa-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+  color: #fff;
+}
+
+/* HERO */
+.hero-slide {
+  min-height: 100vh;
+  height: auto;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  min-height: 100vh;
+  height: auto;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+}
+
+
+/* STATISTIK DESA */
+.statistik-section {
+  padding: 6px 2px;
+  background: #f5f5f5;
+}
+
+.statistik-card {
+  background: #f7f6f4;
+  border-radius: 20px;
+  padding: 50px;
+}
+
+.statistik-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.statistik-title {
+  font-size: 70px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.statistik-title span {
+  color: #f39acb;
+}
+
+.penduduk {
+  display: flex;
+  gap: 30px;
+  margin: 25px 0;
+}
+
+.penduduk .item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.total {
+  font-size: 20px;
+  color: #e91e63;
+}
+
+/* RIGHT */
+.statistik-right {
+  flex: 0 0 60%;
+  display: grid;
+  grid-template-columns: repeat(2, 180px);
+  gap: 30px;
+
+  /* INI KUNCI UTAMA */
+  justify-content: center;
+  align-content: center;
+}
+.statistik-left {
+  margin-left: 200px;
+  transform: translateX(120px);
+    display: flex;
+  flex-direction: column;
+  align-items: flex-end;   /* kunci: rata kanan */
+  text-align: right;  
+
+}
+
+
+
+.circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 60%;
+  color: #fff;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 20px;
+}
+
+.circle span {
+  font-size: 16px;
+  margin-top: 6px;
+}
+
+.purple { background: #9b87b4; }
+.green  { background: #00a86b; }
+.orange { background: #ffb366; }
+.blue   { background: #4f8fa8; }
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .statistik-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .statistik-left,
+  .statistik-right {
+    flex: 100%;
+  }
+
+  .penduduk {
+    justify-content: center;
+  }
+}
+.btn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #4f8fa8, #0f5132);
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-more span {
+  transition: transform 0.3s ease;
+}
+
+.btn-more:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,114,255,0.4);
+}
+
+.btn-more:hover span {
+  transform: translateX(6px);
+}
+.btn-right {
+  display: block;
+  margin-left: auto;
+  margin-top: 16px;
+}
+
+
+
+
+/* FOOTER */
+.footer {
+  background: #0f5132;
+  padding: 15px 0;
+}
+
+@media (max-width: 576px) {
+
+  .visitor-box,
+  .complaint-box {
+    width: calc(100vw - 40px);
+  }
+
+  .visitor-widget {
+    left: 10px;
+    bottom: 10px;
+  }
+
+  .complaint-toggle {
+    right: 10px;
+    bottom: 10px;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+
+  .hero-overlay h1 {
+    font-size: 26px;
+  }
+
+  .hero-overlay h2 {
+    font-size: 20px;
+  }
+
+  .hero-overlay p {
+    font-size: 14px;
+  }
+}

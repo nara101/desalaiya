@@ -1,0 +1,251 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+/* NAVBAR */
+.navbar-custom {
+  background: rgba(0, 0, 0, 0.45);
+  transition: background 0.3s ease;
+}
+
+.navbar-custom.scrolled {
+  background: rgba(15, 81, 50, 0.95);
+}
+
+/* HERO */
+.hero-profil {
+  height: 60vh;
+  min-height: 320px;
+  background-image: url("landscape1.jpeg"); /* ganti dengan gambar kamu */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* overlay gelap agar teks terbaca */
+.hero-profil .overlay {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.55)
+  );
+  display: flex;
+  align-items: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-profil {
+    height: 45vh;
+  }
+
+  .hero-profil h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-profil p {
+    font-size: 1rem;
+  }
+}
+
+
+/* SECTION */
+.section {
+  padding: 70px 0;
+}
+
+.section-title {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* STRUKTUR */
+.org-section {
+  text-align: center;
+  padding: 50px 0;
+  background: #ffffff;
+}
+
+.org-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+
+
+/** statistik "/
+
+/* SECTION */
+.section {
+  padding: 80px 0;
+}
+
+.bg-soft {
+  background: #f7f9fc;
+}
+
+/* STAT CARD */
+.stat-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+}
+
+.stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.stat-card span {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ANIMASI MASUK */
+.stat-box {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.stat-box.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* HOVER ELEGAN */
+.stat-box:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+}
+
+/* ANGKA */
+.stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+.stat-card {
+  position: relative;
+  background: #fff;
+  border-radius: 22px;
+  padding: 110px 20px 30px; /* body turun */
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* HEADER WARNA */
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 80px; /* ⬅️ INI YANG MEMANJANG */
+  background: var(--card-color);
+  border-radius: 22px 22px 0 0;
+}
+
+/* EMOJI DI HEADER */
+.stat-card .emoji {
+  position: absolute;
+  top:40px; /* tengah header */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  z-index: 2;
+}
+
+/* ANGKA */
+.stat-card h3 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+/* LABEL */
+.stat-card span {
+  font-size: 15px;
+  color: #555;
+}
+
+
+/* COLORS */
+.primary { --card-color: #4f8fa8; }
+.blue    { --card-color: #0d6efd; }
+.pink    { --card-color: #e91e63; }
+.green   { --card-color: #00a86b; }
+.orange  { --card-color: #ff9800; }
+ PROGRESS */
+.progress-item {
+  margin-bottom: 25px;
+}
+
+.progress-item label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.progress {
+  height: 12px;
+  border-radius: 20px;
+}
+
+/* DATA NOTE */
+.data-note {
+  background: #f7f9fc;
+  padding: 35px;
+  border-radius: 22px;
+}
+
+.data-note h5 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.data-note ul {
+  margin: 0;
+  padding-left: 18px;
+}
+/* visual*/
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-weight: 800;
+  color: #7ce03a;
+}
+
+/* Kartu catatan */
+.note {
+  padding: 18px 22px;
+  border-radius: 14px;
+  font-size: 14.5px;
+}
+
+.note.male {
+  border-left: 6px solid #6aa89e;
+}
+
+.note.female {
+  border-left: 6px solid #ff9f80;
+}
+
+/* Chart responsive */
+canvas {
+  max-height: 420px;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f5132;
+  padding: 15px 0;
+}
